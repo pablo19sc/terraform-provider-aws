@@ -425,6 +425,14 @@ func (p *servicePackage) FrameworkListResources(ctx context.Context) iter.Seq[*i
 			Identity: inttypes.RegionalSingleParameterIdentity(inttypes.StringIdentityAttribute(names.AttrID, true)),
 		},
 		{
+			Factory:  newNetworkingFlexCostAllocationPolicyResourceAsListResource,
+			TypeName: "aws_ec2_networking_flex_cost_allocation_policy",
+			Name:     "Networking Flex Cost Allocation Policy",
+			Tags:     inttypes.ResourceTagsAttribute(names.AttrID),
+			Region:   inttypes.ResourceRegionDefault(),
+			Identity: inttypes.RegionalSingleParameterIdentity(inttypes.StringIdentityAttribute(names.AttrID, true)),
+		},
+		{
 			Factory:  newSecondaryNetworkResourceAsListResource,
 			TypeName: "aws_ec2_secondary_network",
 			Name:     "SecondaryNetwork",
